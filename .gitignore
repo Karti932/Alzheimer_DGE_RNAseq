@@ -1,0 +1,100 @@
+# ============================
+#  GENERAL
+# ============================
+*.log
+*.out
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+*.bak
+.DS_Store
+
+# ============================
+#  RAW DATA (DO NOT UPLOAD)
+# ============================
+# Raw FASTQ files
+*.fastq
+*.fastq.gz
+
+# SRA files
+*.sra
+
+# Trimmed FASTQ
+trimmed/
+*_trimmed.fastq.gz
+
+# ============================
+#  ALIGNMENT FILES (VERY LARGE)
+# ============================
+*.bam
+*.bam.bai
+*.sam
+*.cram
+
+# STAR output directories
+*_STARtmp/
+*_STARpass1/
+star_index/
+
+# Alignment result folders
+alignment/
+results/*/alignment/
+results/AD/alignment/
+results/CONTROL/alignment/
+
+# ============================
+#  REFERENCE GENOME
+# ============================
+*.fa
+*.fasta
+*.fa.gz
+*.gtf
+*.gtf.gz
+reference/
+
+# ============================
+#  QC REPORTS
+# ============================
+# FastQC
+*_fastqc.html
+*_fastqc.zip
+
+# fastp
+*.html
+*.json
+
+# MultiQC output (keep only zipped or summary)
+multiqc_result/
+results/multiqc_summary/*
+
+# ============================
+#  COUNTS / TEMP
+# ============================
+counts/
+results/*/counts/
+
+# ============================
+#  R & PYTHON MISC
+# ============================
+.Rhistory
+.Rproj.user/
+.RData
+__pycache__/
+*.pyc
+
+# ============================
+#  IDE / EDITOR FILES
+# ============================
+.vscode/
+.idea/
+*.swp
+
+# ============================
+#  ENVIRONMENTS
+# ============================
+env/
+.conda/
+venv/
+*.env
+

@@ -1,0 +1,50 @@
+name: dge_env
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+
+dependencies:
+  # ---------- Core Tools ----------
+  - python=3.10
+  - r-base=4.3
+  - pip
+
+  # ---------- QC ----------
+  - fastqc
+  - multiqc
+  - fastp
+
+  # ---------- Alignment ----------
+  - star
+  - hisat2
+  - samtools
+
+  # ---------- R Bioconductor ----------
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-apeglm
+  - bioconductor-sva
+  - bioconductor-edger
+  - bioconductor-limma
+  - bioconductor-org.hs.eg.db
+  - bioconductor-annotationdbi
+  - bioconductor-clusterprofiler
+
+  # ---------- R CRAN Packages ----------
+  - r-tidyverse
+  - r-ggplot2
+  - r-pheatmap
+  - r-dplyr
+  - r-readr
+  - r-data.table
+  - r-optparse
+
+  # ---------- Python for plots/qc ----------
+  - matplotlib
+  - pandas
+  - seaborn
+  - numpy
+
+  # ---------- Optional tools ----------
+  - sra-tools
